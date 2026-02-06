@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang = "en">
+
+<head>
+    <title>Form Entry</title>
+
+</head>
+
+<body>
+
+    <form action="form.txt" method = "POST" enctype="multipart/form-data">
+
+        <label for = "username">username:</label>
+        <input type="text" id="username" placeholder="username" minlength="6" maxlength="15" required>
+
+        <br>
+
+        <label for = "password">password:</label>
+        <input type="password" id = "password" placeholder="password" minlength="6" maxlength="15" required>
+
+        <br>
+        
+        <label for = "email">email:</label>
+        <input type="email" id = "email" placeholder="name@domain.com" required>
+
+        <br>
+        
+        <label for = "phone">phone number:</label>
+        <input type="tel" id = "phone" placeholder="012 3456789" pattern = "[0-9]{3}-[0-9]{7}" required>
+
+        <br>
+        
+        <label for = "bday">birthdate:</label>
+        <input type="date" id = "bday" required>
+
+        <br>
+
+        <label for = "quantity">quantity:</label>
+        <input type="number" id = "quantity" min="0" required>
+
+        <br>
+
+        <label for = "title">Mr:</label>
+        <input type="radio" id = "Mr." required>
+        <label for = "title">Mrs:</label>
+        <input type="radio" id = "Mrs." required>
+
+        <label for = "title">Sir:</label>
+        <input type="radio" id = "Sir" required>
+        <label for = "title">Madam:</label>
+        <input type="radio" id = "Madam" required>
+
+        <label for = "title">Doctor:</label>
+        <input type="radio" id = "Doctor" required>
+
+        <br>
+
+        <label for = "payment">Payment:</label>
+        <select id = "payment">
+            <option value = "Visa">Visa</option>
+            <option value = "MasterCard">MasterCard</option>
+            <option value = "PayPal">PayPal</option>
+        </select>
+
+        <br>
+
+        <label for = "subscribe">Subscribe:</label>
+        <input type = "checkbox" id = "subscribe"> 
+
+        <br>
+
+        <label for = "comment">Comment:</label>
+        <textarea id = "comment"> Comment</textarea>
+
+        <br>
+
+        <label for = "file">File:</label>
+        <input type = "file" id = "file" accept="music/mp3">
+
+        <br>
+
+
+
+        <br>
+
+        <input type="reset"> <br>
+        <input type="submit">
+
+    </form>
+
+</body>
+
+</html>

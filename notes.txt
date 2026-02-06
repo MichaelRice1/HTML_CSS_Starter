@@ -1,2 +1,12 @@
 In a house, html is the walls and sstructures while CSS is the colours / decorations.
 
+
+
+
+//function declaration in html, can be useful for button onclick method
+
+<script>
+    function doSomething(){
+
+    }
+</script>
